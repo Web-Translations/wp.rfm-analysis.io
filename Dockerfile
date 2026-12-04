@@ -44,7 +44,7 @@ CMD ["php-fpm"]
 
 HEALTHCHECK --interval=30s --timeout=10s CMD /healthcheck.sh || exit 1
 
-FROM alpine:3.24 AS nginx
+FROM alpine:3.25 AS nginx
 
 LABEL maintainer="alexeydemidov@gmail.com"
 
